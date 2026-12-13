@@ -21,25 +21,6 @@
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdUFWL2ZGYlVtR0luYzZ0U2RQUkx5UWNtU3FEZ3FEeTNtSHJHeldES2tHMHlaUWhaaWJ6Zk5oSElJWVMzZ1plcFR1Z2w3U3IyVUxQNlk1WDIxSDNNZ3FRQS9kdC9OVndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDY2Mjk4CWZpbGU6bGlzdGVuYnJhaW56LXNjcm9iYmxlci0wLjEuMC52cGx1Z2luCkk1c2dpRjZtTk9MVDN3bUlnT2EwRWt5L25qOEVEYlZ6aGRhcHZxVjJpQnBvSDBpQ09yZEp4NGg3YU9MOEZlUVdLT0hjZGJZanRJYVlMbjVYQ0J3QkRRPT0K"
     },
     {
-      "id": "lossless-worker",
-      "name": "Lossless Stream Worker",
-      "version": "0.1.0",
-      "description": "Stream lossless FLAC / ALAC or 320 kbps audio from your own Vesper Cloudflare Worker (Navidrome, Jellyfin, or R2), falling back to YouTube Music automatically.",
-      "author": "Vesper Contributors",
-      "capabilities": [
-        "stream_resolver"
-      ],
-      "permissions": {
-        "network": [
-          "*.workers.dev"
-        ]
-      },
-      "minAppVersion": "0.1.56",
-      "downloadUrl": "https://github.com/PABLO-EXT0/vesper-plugins/releases/download/lossless-worker-v0.1.0/lossless-worker-0.1.0.vplugin",
-      "sha256": "29a34a0be28feda22f45b4f8a9e0938d9bf47c16e10660544794628839769c87",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdUFWL2ZGYlVtR081cnVDeG1JbHpXSzE5YUdSZnNzRHRuNU0zYTQrcmhOYlhYbnZudjhoaEhRRVpOY2lYVjVIUjIrbUFwejhWNUNTT1E4YmVVUDlYQW44cXIwTEd5b0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTY4NjkzCWZpbGU6bG9zc2xlc3Mtd29ya2VyLTAuMS4wLnZwbHVnaW4KSmNubkhEejNvSXhkdmwwMFNHM1Fhdkk0TTF2RlBFaEVTOGl4cnMrWVlxOE5oa0lMRU9OUjVSTlZCU2wycFgwQ3BIT1hXWkxPd3VrZU02QlowbVhrQ0E9PQo="
-    },
-    {
       "id": "lrclib-lyrics",
       "name": "LRCLIB Lyrics",
       "version": "0.1.0",
