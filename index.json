@@ -40,6 +40,29 @@
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdUFWL2ZGYlVtR0R3NUhxTjNtcHphc3BKa1d6dWxHVmVxeVo4WDRmRzNTdUJ3MmloK0kydE5Nb2NQZnR0dGdFV25PL3hHNVR5RWZxSmZ3am1MRkNhMUJVNHBDOXdsblF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDY4OTkxCWZpbGU6bHJjbGliLWx5cmljcy0wLjEuMC52cGx1Z2luClo3dWZWaVJ5WVQ1dFEvcGV4akdDYmpvUjhGV2tRYTNYeTVnV1cwQ1ZMSDVyTFdvL1lOKytWVitoblJKU2ZSMzBJYUpzNkxFVDNKS0IxaXhXQjQzakR3PT0K"
     },
     {
+      "id": "spotify",
+      "name": "Spotify",
+      "version": "0.1.0",
+      "description": "Echo-style live Spotify catalog: browse home feeds, search tracks/albums/artists/playlists with ISRC matching, and play via your active audio resolver.",
+      "author": "Vesper Contributors",
+      "capabilities": [
+        "catalog",
+        "playlist_import"
+      ],
+      "permissions": {
+        "network": [
+          "api.spotify.com",
+          "accounts.spotify.com"
+        ],
+        "secrets": true,
+        "playlistWrite": true
+      },
+      "minAppVersion": "0.1.54",
+      "downloadUrl": "https://github.com/PABLO-EXT0/vesper-plugins/releases/download/spotify-v0.1.0/spotify-0.1.0.vplugin",
+      "sha256": "a906564b0bfcc0afdec04505fd9bf4160adffc5eae7ae787bb547e2422c34603",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdUFWL2ZGYlVtR0U3eU50eStrK1hMaWk5RjZaWW5xVWlORW9TejBxeGRaMTVvNEdMUjA5VENuSllrQUdYYW5KaXJ0dVZldnVJTUg2SUlkTTQ1UUdNNG5xaVV5VWV5ZVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTYyNzQ0CWZpbGU6c3BvdGlmeS0wLjEuMC52cGx1Z2luClBXRVNwb212YzZoeUM4bmw2WExFdksyQk4yL3ZGZFplSFVJZVkvMGE2blpacUNCeEpPQThDRFg2VmVPRlF3Y1FMR0hWbDl6U3ZDdmhLZU9OQTZya0FnPT0K"
+    },
+    {
       "id": "spotify-import",
       "name": "Spotify Playlist Import",
       "version": "0.1.0",
