@@ -15,7 +15,7 @@
     },
     "icon": { "type": "string" },
     "homepage": { "type": "string" },
-    "apiVersion": { "type": "integer", "minimum": 1, "maximum": 2 },
+    "apiVersion": { "type": "integer", "minimum": 1, "maximum": 3 },
     "entry": { "type": "string", "minLength": 1 },
     "minAppVersion": { "type": "string", "pattern": "^v?\\d+(\\.\\d+){0,2}([-+].*)?$" },
     "permissions": {
