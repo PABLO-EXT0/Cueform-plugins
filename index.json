@@ -3,9 +3,9 @@
     {
       "id": "listenbrainz-scrobbler",
       "name": "ListenBrainz Scrobbler",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "description": "Submits now-playing and listens to ListenBrainz.",
-      "author": "Vesper Contributors",
+      "author": "Cueform Contributors",
       "capabilities": [
         "scrobbler"
       ],
@@ -16,16 +16,16 @@
         "secrets": true
       },
       "minAppVersion": "0.1.0",
-      "downloadUrl": "https://github.com/PABLO-EXT0/vesper-plugins/releases/download/listenbrainz-scrobbler-v0.1.0/listenbrainz-scrobbler-0.1.0.vplugin",
-      "sha256": "206b0d3a8d6755ea2834d61a47ea83f62227c8b9ff07a0558cde66eab955a3e5",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdUFWL2ZGYlVtR0luYzZ0U2RQUkx5UWNtU3FEZ3FEeTNtSHJHeldES2tHMHlaUWhaaWJ6Zk5oSElJWVMzZ1plcFR1Z2w3U3IyVUxQNlk1WDIxSDNNZ3FRQS9kdC9OVndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDY2Mjk4CWZpbGU6bGlzdGVuYnJhaW56LXNjcm9iYmxlci0wLjEuMC52cGx1Z2luCkk1c2dpRjZtTk9MVDN3bUlnT2EwRWt5L25qOEVEYlZ6aGRhcHZxVjJpQnBvSDBpQ09yZEp4NGg3YU9MOEZlUVdLT0hjZGJZanRJYVlMbjVYQ0J3QkRRPT0K"
+      "downloadUrl": "https://github.com/PABLO-EXT0/Cueform-plugins/releases/download/listenbrainz-scrobbler-v0.1.1/listenbrainz-scrobbler-0.1.1.vplugin",
+      "sha256": "5fd1982b63cbf9a4f43782367da2543c8f67a30a3df8a7fb2dfb86c27fc0d67d",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdUFWL2ZGYlVtR0JReHI2QWpKU3JBWFFyWHZzZEYvdTBlalZhdWVjTjgrMUJLUTdvTFZMMUF2R1I1NFg2VWNhVnpUTFVpYzQvY3dNUzdPWHNZcjhIUktONjNUeWN0MndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDE5MTI5CWZpbGU6bGlzdGVuYnJhaW56LXNjcm9iYmxlci0wLjEuMS52cGx1Z2luCmxEczFwNVFBSlE0NTFLK1c0RFJZZUZTOE53UTVnQy94WE8xcnN4VmdzNUs4SXpVS28rMlA4b2NtODZZem9FV1NaUU9teUtSdVpNNlZuTzV1dUFmNEJ3PT0K"
     },
     {
       "id": "lrclib-lyrics",
       "name": "LRCLIB Lyrics",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "description": "Time-synced and plain-text lyrics from LRCLIB.",
-      "author": "Vesper Contributors",
+      "author": "Cueform Contributors",
       "capabilities": [
         "lyrics"
       ],
@@ -35,16 +35,16 @@
         ]
       },
       "minAppVersion": "0.1.0",
-      "downloadUrl": "https://github.com/PABLO-EXT0/vesper-plugins/releases/download/lrclib-lyrics-v0.1.0/lrclib-lyrics-0.1.0.vplugin",
-      "sha256": "77499d42ff98d7eecb71d538bfb279c38a0a02ea11254398a6dbf1ca0f33d57d",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdUFWL2ZGYlVtR0R3NUhxTjNtcHphc3BKa1d6dWxHVmVxeVo4WDRmRzNTdUJ3MmloK0kydE5Nb2NQZnR0dGdFV25PL3hHNVR5RWZxSmZ3am1MRkNhMUJVNHBDOXdsblF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDY4OTkxCWZpbGU6bHJjbGliLWx5cmljcy0wLjEuMC52cGx1Z2luClo3dWZWaVJ5WVQ1dFEvcGV4akdDYmpvUjhGV2tRYTNYeTVnV1cwQ1ZMSDVyTFdvL1lOKytWVitoblJKU2ZSMzBJYUpzNkxFVDNKS0IxaXhXQjQzakR3PT0K"
+      "downloadUrl": "https://github.com/PABLO-EXT0/Cueform-plugins/releases/download/lrclib-lyrics-v0.1.1/lrclib-lyrics-0.1.1.vplugin",
+      "sha256": "bede475fb844d00f78e1e69b5bc675dd72dcd0d1b655e249939e6ff8de2acc58",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdUFWL2ZGYlVtR0dNVGc5M0gySHNiUHptTWd3Z2tHbDcrdFJjQko1UnkzaHgrMGFoN2VDZG0yNjBvM3RlN2xvVnJKcGJNUFU0ZzN1ZTVHS1AvNUM0RlIwSW1CdFRlNFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDE5MTM2CWZpbGU6bHJjbGliLWx5cmljcy0wLjEuMS52cGx1Z2luCkFDTGtuUTBEMHdGQ2ZtMDVRb0N4VWRLSmlaQmwxNW9TK1JOaVRiWlcrS1p3VDNwRXlHL1ZMeGFqRXM3N2x4QVgzN0RVa3RoWmJERnBWSC9sSXVrV0NRPT0K"
     },
     {
       "id": "spotify",
       "name": "Spotify",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "description": "Echo-style live Spotify catalog: browse home feeds, search tracks/albums/artists/playlists with ISRC matching, and play via your active audio resolver.",
-      "author": "Vesper Contributors",
+      "author": "Cueform Contributors",
       "capabilities": [
         "catalog",
         "playlist_import"
@@ -58,16 +58,16 @@
         "playlistWrite": true
       },
       "minAppVersion": "0.1.54",
-      "downloadUrl": "https://github.com/PABLO-EXT0/vesper-plugins/releases/download/spotify-v0.1.0/spotify-0.1.0.vplugin",
-      "sha256": "a906564b0bfcc0afdec04505fd9bf4160adffc5eae7ae787bb547e2422c34603",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdUFWL2ZGYlVtR0U3eU50eStrK1hMaWk5RjZaWW5xVWlORW9TejBxeGRaMTVvNEdMUjA5VENuSllrQUdYYW5KaXJ0dVZldnVJTUg2SUlkTTQ1UUdNNG5xaVV5VWV5ZVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTYyNzQ0CWZpbGU6c3BvdGlmeS0wLjEuMC52cGx1Z2luClBXRVNwb212YzZoeUM4bmw2WExFdksyQk4yL3ZGZFplSFVJZVkvMGE2blpacUNCeEpPQThDRFg2VmVPRlF3Y1FMR0hWbDl6U3ZDdmhLZU9OQTZya0FnPT0K"
+      "downloadUrl": "https://github.com/PABLO-EXT0/Cueform-plugins/releases/download/spotify-v0.1.1/spotify-0.1.1.vplugin",
+      "sha256": "6624ae7860dfad7bb6da2159aa04142e2857ad393202cb3bf01dff8a236d0d94",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdUFWL2ZGYlVtR0FDWDJsUzk1d1RkTEVTU25aS05zSEtPZFRSL0c2d1JIclVqVGx0MHd3ZVdtMUlnNTV2YUFuMmU0Z3NmQnBFSjIrOFhBekdQRDFYcjVIa2tCTXJyRXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDE5MTQ1CWZpbGU6c3BvdGlmeS0wLjEuMS52cGx1Z2luCk5UN0R5cU9VZFNJSUM1R1lyclAwaVQ0SXBpeXd2VVdBUkV5d3JLWS9xSDdMVzBKWlZUTDdQOWFabjRvTnduNEtSQUJMaU5OR09waHJ5Ukl2eFlrUENnPT0K"
     },
     {
       "id": "spotify-import",
       "name": "Spotify Playlist Import",
-      "version": "0.1.0",
-      "description": "Imports your Spotify playlists and Liked Songs (metadata only) into local Vesper playlists.",
-      "author": "Vesper Contributors",
+      "version": "0.1.1",
+      "description": "Imports your Spotify playlists and Liked Songs (metadata only) into local Cueform playlists.",
+      "author": "Cueform Contributors",
       "capabilities": [
         "playlist_import"
       ],
@@ -80,9 +80,9 @@
         "playlistWrite": true
       },
       "minAppVersion": "0.1.0",
-      "downloadUrl": "https://github.com/PABLO-EXT0/vesper-plugins/releases/download/spotify-import-v0.1.0/spotify-import-0.1.0.vplugin",
-      "sha256": "683a5eba09b38e3ee8f637acf3b9a8f3570c1b8dddaa71daaf9d7948c371494a",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdUFWL2ZGYlVtR0lxZmZ6b2ljZkRxSWNGb2JZR2hZcmluTGVQN2RNM05yeW9kSnVaOVpNVFJ6SzR1ZjI3MnMvdmFLSkdRSlRBeWpJZDl3MThJQ2xWN0FQV2RGWmR3Q0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDY5MDY3CWZpbGU6c3BvdGlmeS1pbXBvcnQtMC4xLjAudnBsdWdpbgpFYzBxcEs2UEFJTnFUUGJsNzdGTnFmVkFzb2N6R2NTNVZyQWJHa0FNUXlDQXdpbWpaeEZqZW1IY0VWNkl4Q25SYUN6cHNpcmdCRkZVTXliNlhpK29Ddz09Cg=="
+      "downloadUrl": "https://github.com/PABLO-EXT0/Cueform-plugins/releases/download/spotify-import-v0.1.1/spotify-import-0.1.1.vplugin",
+      "sha256": "d8d9888e9ddce2be085f5ee8a1793a37a6abacc01f496335e9c9d41a5a9600fc",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdUFWL2ZGYlVtR1B5QzJMdndGNEVPUFhwUUI1MlM0NDdrWW00aW1tYVM5cWJ2Y3FlWCtqMzFmMmREcDNkYm40ZFBMdjlXcm1vSVFPT3hVLzVQaVZmVTdEc2M4UEtIL1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDE5MTQwCWZpbGU6c3BvdGlmeS1pbXBvcnQtMC4xLjEudnBsdWdpbgpnalg3aitNTGJHS1dBOWFRenVhenppOXZEREI0azJ5dXN1bUgxN1dDS2ZDa3FmWXJtdHlSMG00dXZ4Nklya2VSbzYwZDlweDhmZm92QVEwQzVoaVFEdz09Cg=="
     }
   ]
 }
