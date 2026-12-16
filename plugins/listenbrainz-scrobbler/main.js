@@ -1,4 +1,4 @@
-// ListenBrainz scrobbler for Vesper (plugin API v2, QuickJS sandbox).
+// ListenBrainz scrobbler for Cueform (plugin API v2, QuickJS sandbox).
 // Globals: nowPlaying(track), scrobble(track, playedAtUnix). Errors are thrown so the host logs them.
 const ENDPOINT = "https://api.listenbrainz.org/1/submit-listens";
 
@@ -7,8 +7,8 @@ function trackMetadata(track) {
     throw new Error("track needs a title and at least one artist");
   }
   const info = {
-    media_player: "Vesper",
-    submission_client: "Vesper ListenBrainz plugin",
+    media_player: "Cueform",
+    submission_client: "Cueform ListenBrainz plugin",
     submission_client_version: "0.1.0",
     duration_ms: track.durationMs,
   };

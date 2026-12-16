@@ -1,4 +1,4 @@
-// Spotify playlist / Liked Songs importer for Vesper (plugin API v2, QuickJS sandbox).
+// Spotify playlist / Liked Songs importer for Cueform (plugin API v2, QuickJS sandbox).
 // Metadata only: no audio is ever requested from Spotify. The host matches the returned tracks
 // against its catalog and creates the local playlists.
 // Written from the public Spotify Web API reference: https://developer.spotify.com/documentation/web-api

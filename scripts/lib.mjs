@@ -6,7 +6,7 @@ import { fileURLToPath } from "node:url";
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 export const PLUGINS_DIR = path.join(ROOT, "plugins");
 export const DIST_DIR = path.join(ROOT, "dist");
-export const REPO = "PABLO-EXT0/vesper-plugins";
+export const REPO = "PABLO-EXT0/Cueform-plugins";
 
 export const readJson = (p) => JSON.parse(fs.readFileSync(p, "utf8"));
 

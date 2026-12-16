@@ -1,6 +1,6 @@
-# Vesper plugins
+# Cueform plugins
 
-The official plugin registry for [Vesper](https://github.com/PABLO-EXT0/agmusic). It holds the source of first-party plugins and the `index.json` the app reads.
+The official plugin registry for [Cueform](https://github.com/PABLO-EXT0/Cueform). It holds the source of first-party plugins and the `index.json` the app reads.
 
 ## Layout
 
@@ -14,7 +14,7 @@ docs/SIGNING.md            release signing setup
 
 ## How the app consumes it
 
-The app fetches `https://raw.githubusercontent.com/PABLO-EXT0/vesper-plugins/main/index.json`, which is `{"plugins":[...]}`. Each entry has `id, name, version, description, author, capabilities, permissions, minAppVersion, downloadUrl, sha256, signature, changelog`. The app downloads the `.vplugin` (a zip with `plugin.json` at its root) from `downloadUrl` (a GitHub Release asset), checks `sha256`, verifies the minisign `signature` over the raw package bytes against its built-in official public key, then extracts it into its plugin directory.
+The app fetches `https://raw.githubusercontent.com/PABLO-EXT0/Cueform-plugins/main/index.json`, which is `{"plugins":[...]}`. Each entry has `id, name, version, description, author, capabilities, permissions, minAppVersion, downloadUrl, sha256, signature, changelog`. The app downloads the `.vplugin` (a zip with `plugin.json` at its root) from `downloadUrl` (a GitHub Release asset), checks `sha256`, verifies the minisign `signature` over the raw package bytes against its built-in official public key, then extracts it into its plugin directory.
 
 ## Trust model
 
