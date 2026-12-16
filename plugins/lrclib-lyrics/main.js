@@ -1,7 +1,7 @@
-// LRCLIB lyrics for Vesper (plugin API v2, QuickJS sandbox). API: https://lrclib.net
+// LRCLIB lyrics for Cueform (plugin API v2, QuickJS sandbox). API: https://lrclib.net
 // Global: getLyrics(track) -> { synced?: [{timeMs, text}], plain?: string } | null.
 const BASE = "https://lrclib.net/api/";
-const HEADERS = { "User-Agent": "Vesper LRCLIB plugin/0.1.0 (https://github.com/PABLO-EXT0/vesper-plugins)" };
+const HEADERS = { "User-Agent": "Cueform LRCLIB plugin/0.1.1 (https://github.com/PABLO-EXT0/Cueform-plugins)" };
 
 function query(params) {
   return params.map(([k, v]) => k + "=" + encodeURIComponent(String(v))).join("&");

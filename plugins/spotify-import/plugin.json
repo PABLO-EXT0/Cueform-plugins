@@ -1,9 +1,9 @@
 {
   "id": "spotify-import",
   "name": "Spotify Playlist Import",
-  "version": "0.1.0",
-  "description": "Imports your Spotify playlists and Liked Songs (metadata only) into local Vesper playlists.",
-  "author": "Vesper Contributors",
+  "version": "0.1.1",
+  "description": "Imports your Spotify playlists and Liked Songs (metadata only) into local Cueform playlists.",
+  "author": "Cueform Contributors",
   "capabilities": ["playlist_import"],
   "apiVersion": 2,
   "entry": "main.js",

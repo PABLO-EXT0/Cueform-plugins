@@ -1,9 +1,9 @@
 {
   "id": "listenbrainz-scrobbler",
   "name": "ListenBrainz Scrobbler",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Submits now-playing and listens to ListenBrainz.",
-  "author": "Vesper Contributors",
+  "author": "Cueform Contributors",
   "capabilities": ["scrobbler"],
   "apiVersion": 2,
   "entry": "main.js",

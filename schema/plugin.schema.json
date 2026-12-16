@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Vesper plugin manifest (plugin.json)",
+  "title": "Cueform plugin manifest (plugin.json)",
   "type": "object",
   "required": ["id", "name", "version", "description", "author", "capabilities", "apiVersion", "entry"],
   "properties": {
