@@ -15,6 +15,19 @@
       "order": 0
     },
     {
+      "clientId": "92",
+      "name": "IOS_PRODUCER",
+      "version": "0.147.945",
+      "osName": "iPhone",
+      "osVersion": "18.3.2.22D82",
+      "deviceMake": "Apple",
+      "deviceModel": "iPhone16,2",
+      "userAgent": "com.google.ios.youtubeproducer/0.147.945 (iPhone16,2; U; CPU iOS 18_3_2 like Mac OS X;)",
+      "params": null,
+      "requires_po_token": false,
+      "order": 5
+    },
+    {
       "clientId": "5",
       "name": "IOS",
       "version": "21.26.4",
