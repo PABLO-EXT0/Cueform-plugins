@@ -23,7 +23,7 @@
     {
       "id": "lrclib-lyrics",
       "name": "LRCLIB Lyrics",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "description": "Time-synced and plain-text lyrics from LRCLIB.",
       "author": "Cueform Contributors",
       "capabilities": [
@@ -35,9 +35,9 @@
         ]
       },
       "minAppVersion": "0.1.0",
-      "downloadUrl": "https://github.com/PABLO-EXT0/Cueform-plugins/releases/download/lrclib-lyrics-v0.1.1/lrclib-lyrics-0.1.1.vplugin",
-      "sha256": "bede475fb844d00f78e1e69b5bc675dd72dcd0d1b655e249939e6ff8de2acc58",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdUFWL2ZGYlVtR0dNVGc5M0gySHNiUHptTWd3Z2tHbDcrdFJjQko1UnkzaHgrMGFoN2VDZG0yNjBvM3RlN2xvVnJKcGJNUFU0ZzN1ZTVHS1AvNUM0RlIwSW1CdFRlNFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDE5MTM2CWZpbGU6bHJjbGliLWx5cmljcy0wLjEuMS52cGx1Z2luCkFDTGtuUTBEMHdGQ2ZtMDVRb0N4VWRLSmlaQmwxNW9TK1JOaVRiWlcrS1p3VDNwRXlHL1ZMeGFqRXM3N2x4QVgzN0RVa3RoWmJERnBWSC9sSXVrV0NRPT0K"
+      "downloadUrl": "https://github.com/PABLO-EXT0/Cueform-plugins/releases/download/lrclib-lyrics-v0.1.2/lrclib-lyrics-0.1.2.vplugin",
+      "sha256": "10790eccabf935981f1dffac6c4e882d02d3f567765021dec568ab678dcf5a75",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdUFWL2ZGYlVtR09zYk10bmxkalBEOVRUWlVGckhrTTF2WUdyd21VelpwU01JVnpTNFdhbjN3QkErODJ3UlZtdnBWc1FwUWNobGp3cTh3R056UGV0WVNEajRMYU14TVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTQ3MjI2CWZpbGU6bHJjbGliLWx5cmljcy0wLjEuMi52cGx1Z2luCmNYbGZFRFgzbEVPaG1XbGVkWlBzNHEzL1hFK2ZQZksxV0tQRCtpWVorRXRUb2Z5a1UwWWJtN0FjUmNpWHVhSmhJRVZMN29JUTJwNWlXdnQxdGxWWUNBPT0K"
     },
     {
       "id": "spotify",
