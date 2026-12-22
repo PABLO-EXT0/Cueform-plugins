@@ -113,7 +113,13 @@ function loadLyrics(route) {
   };
   const ctx = vm.createContext({ host });
   vm.runInContext(lrSource, ctx);
-  return { calls, getLyrics: (t) => { const r = ctx.getLyrics(t); return r == null ? r : JSON.parse(JSON.stringify(r)); } };
+  const plain = (v) => (v == null ? v : JSON.parse(JSON.stringify(v)));
+  return {
+    calls,
+    getLyrics: (t) => plain(ctx.getLyrics(t)),
+    selectSearchMatch: (entries, t) => plain(ctx.selectSearchMatch(entries, t)),
+    normaliseName: (s) => ctx.normaliseName(s),
+  };
 }
 
 const lrTrack = { id: "t1", pluginId: "x", title: "Song", artists: ["A", "B"], album: "Album", durationMs: 123500 };
@@ -175,6 +181,102 @@ test("lrclib-lyrics rate limiting throws, empty title returns null, only lrclib.
   assert.equal(p.getLyrics({ title: "T/&?", artists: [] }), null);
   for (const c of p.calls) assert.equal(new URL(c.url).hostname, "lrclib.net");
   assert.match(p.calls[0].url, /q=T%2F%26%3F$/);
+});
+
+const lrSearchTrack = { ...lrTrack, durationMs: 200000 };
+const notFound = (url) => (url.includes("/api/search") ? { status: 200, body: [] } : { status: 404 });
+
+test("lrclib-lyrics search skips a first result whose length is off", () => {
+  const p = loadLyrics((url) => url.includes("/api/search")
+    ? { status: 200, body: [
+        { trackName: "Song", artistName: "A", duration: 250, syncedLyrics: "[00:01.00]radio intro" },
+        { trackName: "Song", artistName: "A", duration: 201, syncedLyrics: "[00:01.00]album words" },
+      ] }
+    : { status: 404 });
+  assert.deepEqual(p.getLyrics(lrSearchTrack), { synced: [{ timeMs: 1000, text: "album words" }] });
+});
+
+test("lrclib-lyrics search ignores a different song even when its length is closer", () => {
+  const entries = [
+    { trackName: "Different Tune", artistName: "A", duration: 200, syncedLyrics: "[00:01.00]wrong song" },
+    { trackName: "Song", artistName: "A", duration: 230, syncedLyrics: "[00:01.00]right song, other cut" },
+  ];
+  const p = loadLyrics((url) => url.includes("/api/search") ? { status: 200, body: entries } : { status: 404 });
+  assert.deepEqual(p.getLyrics(lrSearchTrack), { plain: "right song, other cut" });
+});
+
+test("lrclib-lyrics search prefers an exact title over a containment match, even when plain", () => {
+  const entries = [
+    { trackName: "Welcome Home", artistName: "A", duration: 200, syncedLyrics: "[00:01.00]containment words" },
+    { trackName: "Home", artistName: "A", duration: 240, plainLyrics: "exact plain words" },
+  ];
+  const p = loadLyrics((url) => url.includes("/api/search") ? { status: 200, body: entries } : { status: 404 });
+  assert.deepEqual(p.getLyrics({ ...lrSearchTrack, title: "Home" }), { plain: "exact plain words" });
+});
+
+test("lrclib-lyrics out-of-tolerance search result becomes untimed plain text", () => {
+  const withPlain = [{ trackName: "Song", artistName: "A", duration: 212, plainLyrics: "plain words", syncedLyrics: "[00:01.00]timed" }];
+  assert.deepEqual(loadLyrics((url) => url.includes("/api/search") ? { status: 200, body: withPlain } : { status: 404 }).getLyrics(lrSearchTrack), { plain: "plain words" });
+  const synced = [{ trackName: "Song", artistName: "A", duration: 212, syncedLyrics: "[00:01.00]first\n[00:05.00]second" }];
+  const r = loadLyrics((url) => url.includes("/api/search") ? { status: 200, body: synced } : { status: 404 }).getLyrics(lrSearchTrack);
+  assert.deepEqual(r, { plain: "first\nsecond" });
+  assert.equal(r.synced, undefined);
+});
+
+test("lrclib-lyrics search with unknown track length", () => {
+  const unknownTrack = { ...lrTrack, durationMs: 0 };
+  const mixed = [
+    { trackName: "Song", artistName: "A", duration: null, plainLyrics: "p1" },
+    { trackName: "Song", artistName: "A", duration: 200, syncedLyrics: "[00:01.00]s" },
+  ];
+  const p = loadLyrics((url) => url.includes("/api/search") ? { status: 200, body: mixed } : { status: 404 });
+  assert.deepEqual(p.getLyrics(unknownTrack), { synced: [{ timeMs: 1000, text: "s" }] });
+  const plainOnly = [
+    { trackName: "Song", artistName: "A", duration: 300, plainLyrics: "first plain" },
+    { trackName: "Song", artistName: "A", duration: 100, plainLyrics: "second plain" },
+  ];
+  const q = loadLyrics((url) => url.includes("/api/search") ? { status: 200, body: plainOnly } : { status: 404 });
+  assert.deepEqual(q.getLyrics(unknownTrack), { plain: "first plain" });
+});
+
+test("lrclib-lyrics search matches feat. titles and artists", () => {
+  const p = loadLyrics((url) => url.includes("/api/search")
+    ? { status: 200, body: [{ trackName: "Song (feat. Guest)", artistName: "A feat. Guest", duration: 200, syncedLyrics: "[00:01.00]featured" }] }
+    : { status: 404 });
+  assert.deepEqual(p.getLyrics({ ...lrSearchTrack, title: "Song [Remastered] ft. Other" }), { synced: [{ timeMs: 1000, text: "featured" }] });
+  for (const [raw, want] of [["Song ft. X", "song"], ["Song featuring X", "song"], ["Song [feat. X]", "song"], ["Featherweight", "featherweight"], ["Don't Stop (2011 Mix)", "dontstop2011mix"]]) {
+    assert.equal(p.normaliseName(raw), want);
+  }
+});
+
+test("lrclib-lyrics search needs a matching primary artist when the track has one", () => {
+  const p = loadLyrics((url) => url.includes("/api/search")
+    ? { status: 200, body: [{ trackName: "Song", artistName: "Someone Else", duration: 200, syncedLyrics: "[00:01.00]not them" }] }
+    : { status: 404 });
+  assert.deepEqual(p.selectSearchMatch([{ trackName: "Song", artistName: "Someone Else", duration: 200, syncedLyrics: "[00:01.00]not them" }], { title: "Song", artists: ["Artist"], durationMs: 200000 }), { synced: [{ timeMs: 1000, text: "not them" }] });
+  assert.deepEqual(p.selectSearchMatch([{ trackName: "Song", artistName: "Someone Else", duration: 200, syncedLyrics: "[00:01.00]x" }], { title: "Song", artists: [], durationMs: 200000 }), { synced: [{ timeMs: 1000, text: "x" }] });
+});
+
+test("lrclib-lyrics keeps an exact plain match unless search finds synced lyrics", () => {
+  const exactPlain = { plainLyrics: "exact plain" };
+  const synced = [{ trackName: "Song", artistName: "A", duration: 123.5, syncedLyrics: "[00:01.00]timed" }];
+  const withSynced = loadLyrics((url) => url.includes("/api/search") ? { status: 200, body: synced } : { status: 200, body: exactPlain });
+  assert.deepEqual(withSynced.getLyrics(lrTrack), { synced: [{ timeMs: 1000, text: "timed" }] });
+  assert.equal(withSynced.calls.length, 2);
+
+  const searchEmpty = loadLyrics((url) => url.includes("/api/search") ? { status: 200, body: [] } : { status: 200, body: exactPlain });
+  assert.deepEqual(searchEmpty.getLyrics(lrTrack), { plain: "exact plain" });
+
+  const searchPlainOnly = loadLyrics((url) => url.includes("/api/search") ? { status: 200, body: [{ trackName: "Song", artistName: "A", duration: 123.5, plainLyrics: "other" }] } : { status: 200, body: exactPlain });
+  assert.deepEqual(searchPlainOnly.getLyrics(lrTrack), { plain: "exact plain" });
+
+  const searchFails = loadLyrics((url) => url.includes("/api/search") ? { status: 500, body: "x" } : { status: 200, body: exactPlain });
+  assert.deepEqual(searchFails.getLyrics(lrTrack), { plain: "exact plain" });
+
+  const searchLimited = loadLyrics((url) => url.includes("/api/search") ? { status: 429 } : { status: 200, body: exactPlain });
+  assert.deepEqual(searchLimited.getLyrics(lrTrack), { plain: "exact plain" });
+
+  assert.deepEqual(loadLyrics(notFound).getLyrics(lrTrack), null);
 });
 
 // ---- spotify-import ----
